@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "planets": {
+    "1187703350": {
+      "type": "forest",
+      "seed": 0
+    },
+    "1189166952": {
+      "type": "islands",
+      "seed": 0
+    },
+    "1189207210": {
+      "type": "islands",
+      "seed": 1
+    },
+    "1189234482": {
+      "type": "islands",
+      "seed": 2
+    },
+    "1190948202": {
+      "type": "islands",
+      "seed": 3
+    },
+    "1191242647": {
+      "type": "crystal",
+      "seed": 0
+    },
+    "1191265207": {
+      "type": "lava",
+      "seed": 0
+    },
+    "1231523338": {
+      "type": "islands",
+      "seed": 4
+    },
+    "1281978093": {
+      "type": "islands",
+      "seed": 5
+    },
+    "1292644349": {
+      "type": "dunes",
+      "seed": 1
+    },
+    "1292937668": {
+      "type": "crystal",
+      "seed": 1
+    },
+    "1292944607": {
+      "type": "dunes",
+      "seed": 2
+    },
+    "1293027892": {
+      "type": "dunes",
+      "seed": 3
+    },
+    "1293840983": {
+      "type": "forest",
+      "seed": 1
+    },
+    "1293872631": {
+      "type": "islands",
+      "seed": 6
+    },
+    "1294139649": {
+      "type": "dunes",
+      "seed": 4
+    },
+    "1297146396": {
+      "type": "forest",
+      "seed": 2
+    },
+    "1307996597": {
+      "type": "forest",
+      "seed": 3
+    },
+    "1308279794": {
+      "type": "crystal",
+      "seed": 2
+    },
+    "1313249946": {
+      "type": "islands",
+      "seed": 8
+    },
+    "1336445348": {
+      "type": "forest",
+      "seed": 4
+    },
+    "1340060750": {
+      "type": "islands",
+      "seed": 9
+    },
+    "1341372715": {
+      "type": "bands",
+      "seed": 0
+    },
+    "1349230281": {
+      "type": "islands",
+      "seed": 10
+    },
+    "1353952191": {
+      "type": "islands",
+      "seed": 11
+    },
+    "1353952379": {
+      "type": "islands",
+      "seed": 12
+    },
+    "1353952633": {
+      "type": "islands",
+      "seed": 13
+    },
+    "1353952921": {
+      "type": "islands",
+      "seed": 14
+    },
+    "1353953215": {
+      "type": "islands",
+      "seed": 15
+    },
+    "1353953428": {
+      "type": "islands",
+      "seed": 16
+    },
+    "1353986144": {
+      "type": "islands",
+      "seed": 17
+    },
+    "1357857350": {
+      "type": "dunes",
+      "seed": 8
+    },
+    "1379107837": {
+      "type": "forest",
+      "seed": 5
+    },
+    "1379107961": {
+      "type": "forest",
+      "seed": 6
+    },
+    "1379108083": {
+      "type": "bands",
+      "seed": 2
+    },
+    "1379108217": {
+      "type": "dunes",
+      "seed": 6
+    },
+    "1379108349": {
+      "type": "dunes",
+      "seed": 0
+    },
+    "1379110325": {
+      "type": "dunes",
+      "seed": 7
+    },
+    "1391407801": {
+      "type": "ice",
+      "seed": 2
+    },
+    "1440046906": {
+      "type": "islands",
+      "seed": 19
+    },
+    "1491739640": {
+      "type": "islands",
+      "seed": 20
+    },
+    "1491808166": {
+      "type": "ice",
+      "seed": 3
+    },
+    "1493643206": {
+      "type": "dunes",
+      "seed": 5
+    },
+    "1498370258": {
+      "type": "lava",
+      "seed": 1
+    },
+    "1505178400": {
+      "type": "lava",
+      "seed": 2
+    },
+    "1512113654": {
+      "type": "islands",
+      "seed": 21
+    },
+    "1512206268": {
+      "type": "islands",
+      "seed": 22
+    },
+    "1513119619": {
+      "type": "ice",
+      "seed": 4
+    },
+    "1513467245": {
+      "type": "islands",
+      "seed": 23
+    },
+    "1513930078": {
+      "type": "islands",
+      "seed": 24
+    },
+    "1516703827": {
+      "type": "islands",
+      "seed": 7
+    },
+    "1516883767": {
+      "type": "dunes",
+      "seed": 9
+    },
+    "1518546734": {
+      "type": "forest",
+      "seed": 7
+    },
+    "1518880026": {
+      "type": "islands",
+      "seed": 18
+    },
+    "1518993871": {
+      "type": "ice",
+      "seed": 0
+    },
+    "1519291829": {
+      "type": "islands",
+      "seed": 25
+    },
+    "1521016377": {
+      "type": "lava",
+      "seed": 3
+    }
+  }
+}
